@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-watermark-toolkit"
+version = "0.1.0"
+description = "Experimental invisible image watermarking with repeated payloads, error correction, and blind geometric synchronization."
+keywords = ["watermarking", "image-processing", "computer-vision", "provenance", "pytorch"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Multimedia :: Graphics",
+]
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hiroki Endo"}]
+dependencies = [
+  "numpy>=1.26",
+  "opencv-python>=4.8",
+  "Pillow>=10",
+  "reedsolo>=1.7",
+  "torch>=2.3",
+  "torchvision>=0.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+watermark-encode = "image_watermark_toolkit.cli:encode_main"
+watermark-decode = "image_watermark_toolkit.cli:decode_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

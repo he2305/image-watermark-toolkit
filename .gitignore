@@ -1,0 +1,30 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Local models/checkpoints
+models/
+ckpts/
+.vendor/
+*.pth
+*.pt
+*.ckpt
+
+# Local image workflows
+encode_in/*
+!encode_in/.gitkeep
+encode_out/*
+!encode_out/.gitkeep
+decode_in/*
+!decode_in/.gitkeep
+decode_out/*
+!decode_out/.gitkeep
+work/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

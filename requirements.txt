@@ -1,0 +1,7 @@
+numpy>=1.26
+opencv-python>=4.8
+Pillow>=10
+reedsolo>=1.7
+torch>=2.3
+torchvision>=0.18
+pytest>=8
